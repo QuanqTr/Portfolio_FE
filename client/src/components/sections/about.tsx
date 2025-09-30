@@ -97,7 +97,7 @@ export default function About() {
                   Hi there! My name is <span className="font-bold text-primary text-2xl">Trần Đại Quang</span> and I'm a passionate Front-end Developer/UX-UI Designer.
                 </p>
                 <p className="text-lg text-muted-foreground mb-4">
-                  I graduated in July 2025 with a degree in  <span className="font-bold text-primary">Software Engineering</span> from Hue University of Sciences, Hue University. My career goal is to become a <span className="font-bold text-primary">UX-UI Designer and a bridge system engineer (BrSE)</span>
+                  I graduated in July 2025 with a degree in  <span className="font-bold text-primary">Software Engineering</span> from Hue University of Sciences, Hue University. My career goal is to become a <span className="font-bold text-primary">Front-end developer and a bridge system engineer (BrSE)</span>
                   
                 </p>
                 <p className="text-lg text-muted-foreground">

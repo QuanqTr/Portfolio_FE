@@ -14,8 +14,8 @@ export default function Hero() {
 
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/TranDaiQuang_resume.pdf';
-    link.download = 'TranDaiQuang_resume.pdf';
+    link.href = '/CV_TranDaiQuang.pdf';
+    link.download = 'CV_TranDaiQuang.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -69,7 +69,7 @@ export default function Hero() {
                 <div className="px-4 pb-4 h-[88vh]">
                   <div className="bg-gray-50 rounded-lg overflow-hidden shadow-inner border h-full">
                     <iframe
-                      src="/TranDaiQuang_resume.pdf"
+                      src="/CV_TranDaiQuang.pdf"
                       width="100%"
                       height="100%"
                       className="border-0"
